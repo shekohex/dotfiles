@@ -255,11 +255,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1793356532,
-        "narHash": "sha256-Sjm/xr8rJqcQLm7gA/zHBOO96OH4dExb4UXn5H1N8RU=",
+        "lastModified": 1796039731,
+        "narHash": "sha256-/ID6Zf9ep+wlzTm+PHQDFlyRZNeyjBl8P7LZ7ZYUqJ8=",
         "ref": "feat/linux-cloud-latest",
-        "rev": "cc93f379501606b34d68f5b0288f1508246afe1b",
-        "revCount": 911,
+        "rev": "72e6406cbb11d8f5d3be7e2d729019e9a21ceae0",
+        "revCount": 2636,
         "type": "git",
         "url": "file:///home/shady/github/shekohex/hex"
       },
