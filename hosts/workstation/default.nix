@@ -44,7 +44,10 @@
     openssh.authorizedKeysInHomedir = false;
     # Let my user talk to FIDO2 security keys (SSH ed25519-sk).
     udev.packages = [ pkgs.libfido2 ];
-    tailscale.enable = true;
+    tailscale = {
+      enable = true;
+      extraSetFlags = [ "--ssh" ];
+    };
     pulseaudio.enable = false;
   };
 
