@@ -2,10 +2,10 @@
 
 let
   # From repo root: nix run .#update-t3code [-- <tag>]
-  version = "0.1.17-nightly.20261217.6360";
+  version = "0.1.18-nightly.20261219.6478";
   desktopAsset = "T3-Code-Nightly-x86_64.AppImage";
-  desktopHash = "sha256-LH1ecKXKZpAnXRcLcAwNa1BqQuXUemIY+j+lch9QaNs=";
-  cliHash = "sha256-kAxMb65nEpaQiTK4DGDtZzouGmC3F0PeDwQxBXqxOTc=";
+  desktopHash = "sha256-WSv06LxDvTQQIW4cmA6AMovQWV0ir9fTDIbaD5IpRe0=";
+  cliHash = "sha256-z3JVQA7g/XTH+/Raj6hpyroEdUzMlOK+vn6r3y6otZY=";
   port = 3157;
   releaseUrl = "https://github.com/pingdotgg/t3code/releases/download/v${version}";
 
